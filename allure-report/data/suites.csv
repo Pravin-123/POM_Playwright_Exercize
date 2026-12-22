@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","18370","click on Cart product","chromium","2026-12-22","passed","2026-12-22","","SauceDemoTestWithComponenetObjectModel.spec.ts","",""
+"","5660","validate Loginb","chromium","2026-12-22","passed","2026-12-22","","SauceDemoTestWithComponenetObjectModel.spec.ts","",""
+"","15352","validate Product page","chromium","2026-12-22","passed","2026-12-22","","SauceDemoTestWithComponenetObjectModel.spec.ts","",""
